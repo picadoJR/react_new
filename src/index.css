@@ -1,0 +1,216 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f3f4f6;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  background-color: #1f2937;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #60a5fa;
+}
+
+.search input {
+  padding: 6px 10px;
+  border-radius: 4px 0 0 4px;
+  border: none;
+  outline: none;
+}
+
+.search button {
+  padding: 6px 12px;
+  border: none;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 4px 4px 0;
+}
+
+.search button:hover {
+  background-color: #1d4ed8;
+}
+
+/* ================= HOME ================= */
+
+.container {
+  display: flex;
+  padding: 30px;
+  gap: 30px;
+}
+
+.products {
+  flex: 2;
+}
+
+.products h2 {
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* ================= CARD ================= */
+
+.card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-body h3 {
+  margin: 0 0 5px 0;
+}
+
+.card-body h4 {
+  margin-top: 10px;
+  color: #111827;
+}
+
+.buttons {
+  margin-top: 10px;
+}
+
+.edit {
+  background-color: #e5e7eb;
+  border: none;
+  padding: 6px 10px;
+  margin-right: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.delete {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.delete:hover {
+  background-color: #dc2626;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+  flex: 1;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+}
+
+.sidebar h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.sidebar label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.sidebar input,
+.sidebar select {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 12px 0;
+  border-radius: 4px;
+  border: 1px solid #d1d5db;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.add-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* ================= PROPS PAGE ================= */
+
+.props {
+  padding: 40px;
+  text-align: center;
+}
+
+.props h1 {
+  margin-bottom: 10px;
+}
+
+.avatars {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.avatar img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar h3 {
+  margin-top: 10px;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #1f2937;
+  color: white;
+  text-align: center;
+}
